@@ -36,6 +36,7 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
         * Studio della documentazione relativa al formato di compressione dinamico
         * Implementazione della codifica dei blocchi secondo il formato di compressione dinamico
         * Verifica del corretto funzionamento del formato dinamico attraverso il decompressore di test infgen
+        * Implementazione dell'algoritmo di decompressione
     * Studio dei metodi di ottimizzazione dell'algoritmo DEFLATE
         * Raccolta di informazioni relative alle tabelle di hash e delle tabelle di hash "a catena"
         * Realizzazione di un progetto di prova che utilizza le tabelle di hash "a catena"
