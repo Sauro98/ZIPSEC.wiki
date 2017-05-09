@@ -24,7 +24,7 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
     * Implementazione di prova di un programma che realizza la codifica di Huffman per verificare il risultato dello studio
     * Raccolta di informazioni sull'algoritmo LZ77 e studio delle stesse
     * Implementazione di prova di un programma che realizza la compressione con LZ77 per verificare il risultato dello studio
-    * Analisi della documentazione relativa al protocollo DEFLATE
+    * Analisi della documentazione relativa al protocollo DEFLATE e realizzazione dell'algoritmo
         * Studio della documentazione relativa al formato di compressione statico
         * Implementazione della codifica di blocchi secondo il formato di compressione statico
         * Verifica del corretto funzionamento del formato statico attraverso il decompressore di test infgen
@@ -34,4 +34,13 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
         * Studio della documentazione relativa al formato di compressione dinamico
         * Implementazione della codifica dei blocchi secondo il formato di compressione dinamico
         * Verifica del corretto funzionamento del formato dinamico attraverso il decompressore di test infgen
+    * Studio dei metodi di ottimizzazione dell'algoritmo DEFLATE
+        * Raccolta di informazioni relative alle tabelle di hash e delle tabelle di hash "a catena"
+        * Realizzazione di un progetto di prova che utilizza le tabelle di hash "a catena"
+        * Inserimento delle tabelle di hash "a catena" nel progetto principale
+        * Raccolta di informazioni relative alla creazione di alberi di Huffman a profondità limitata
+        * Realizzazione di un progetto di prova che utilizza gli alberi di Huffman a profondità limitata
+        * Inserimento delle tabelle degli alberi di Huffman a profondità limitata nel progetto principale
+* Realizzazione dell'interfaccia utente che permette di combinare le due funzionalit&agrave;
+       
         
