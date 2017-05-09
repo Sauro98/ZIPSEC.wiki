@@ -8,7 +8,7 @@ Per criptare un blocco si effettua una iniziale permutazione (sostituzione dell'
 Le 16 fasi sono costituite dai seguenti passaggi:
 * Il blocco viene diviso in 2 met&agrave; di 32 bit ciascuna
 * Una met&agrave; è mescolata con una sotto-chiave (diversa per ogni ciclo) generata dalla chiave principale con una operazione di XOR effettuata nella funzione di Fiestel e poi mescolata con l'altra met&agrave; in XOR
-* LE due met&agrave; vengono invertite e viene effettuato il ciclo sucessivo
+* Le due met&agrave; vengono invertite e viene effettuato il ciclo sucessivo
 
 Alla fine dell'ultimo passaggio le due met&agrave; non vengono invertite, per rendere criptazione e decriptazione simili fra loro. Infatti il processo di decrittazione consiste nell'applicare lo stesso algoritmo utilizzando le stesse sotto-chiavi della crittazione, ma in ordine inverso.
 
