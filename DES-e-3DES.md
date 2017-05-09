@@ -42,5 +42,6 @@ Da queste specifiche si può dedurre che ci saranno tre diverse modalit&agrave; 
 
 ***
 
-Fonti: 
+Fonti:   
 [Wikipedia](https://it.wikipedia.org/wiki/Data_Encryption_Standard)   
+[Wikipedia - informazioni aggiuntive](https://it.wikipedia.org/wiki/Informazioni_aggiuntive_su_DES)
