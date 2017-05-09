@@ -1,1 +1,4 @@
-L'algoritmo DES &egrave; un alogritmo di cifratura simmetrica con chiave di 64 bits.
+L'algoritmo DES &egrave; un alogritmo di cifratura simmetrica con chiave di 64 bit.
+L'algoritmo DES &egrave; stato violato nel 1998 quindi non &egrave; sicuro per dati che devono rimanere assolutamente riservati ma, anche con questo difetto può essere usato per una operazione di crittazione più veloce e con possibilitagrave; di recupero per utenti che per diversi motivi si possono dimenticare la password. In futuro sarà implementato anche un tool di decrittazione forzata per forzare archivi di cui si &egrave; dimenticata la password. 
+
+Come detto prima si usa una chiave di 64 bit che perograve; 
