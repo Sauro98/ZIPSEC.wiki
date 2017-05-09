@@ -1,0 +1,1 @@
+Nei blocchi dinamici dell'algoritmo DEFLATE può succedere che la profondità dell'albero di Huffman generato sia maggiore di 15, il limite massimo imposto dall'algoritmo per garantire un buon rapporto di compressione.
