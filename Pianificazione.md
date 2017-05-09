@@ -15,6 +15,8 @@ La compressione è realizzata secondo l'algoritmo DEFLATE. Questo è un algoritm
 
 Questi tre protocolli sono completamente liberi per uso non commerciale e quindi adatti allo svolgimento di questo progetto.
  
+***
+
 Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
 * Cifratura
     * Analisi della documentazione relativa al protocollo DES
