@@ -12,7 +12,7 @@ Le 16 fasi sono costituite dai seguenti passaggi:
 
 Alla fine dell'ultimo passaggio le due met&agrave; non vengono invertite, per rendere criptazione e decriptazione simili fra loro. Infatti il processo di decrittazione consiste nell'applicare lo stesso algoritmo utilizzando le stesse sotto-chiavi della crittazione, ma in ordine inverso.
 
-### Funzione di Fiestel
+### Funzione di Fiestel (#fiestel)
 
 Opera su met&agrave; blocco (32 bits) ed &egrave; costituita da 4 passaggi:
 * Espansione: I 32 bit sono espansi a 48 duplicando alcuni bit specifici
