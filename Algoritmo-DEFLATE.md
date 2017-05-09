@@ -1,0 +1,1 @@
+L'algoritmo DEFLATE permette di comprimere i dati senza perdite combinando le azioni degli algoritmi LZ77 e Huffman.
