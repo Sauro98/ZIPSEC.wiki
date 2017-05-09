@@ -1,0 +1,1 @@
+L'algoritmo DES &egrave; un alogritmo di cifratura simmetrica con chiave di 64 bits.
