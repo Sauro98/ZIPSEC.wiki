@@ -30,3 +30,12 @@ Viene creata la chiave effettiva di 56 bit scartando ogni ottavo bit dalla chiav
 
 ## 3DES
 
+L'algoritmo 3DES è nato per sostituire il "forzabile" DES ed ha mantenuto la compatibilit&agrave; con lo stesso. Consiste nell'utilizzare tre chiavi da 64 bit ed applicare per ognuna di queste chiavi l'algoritmo DES sul blocco da cifrare:
+* Si effettua una crittazione con la prima chiave
+* Si effettua una decrittazione con la seconda chiave
+* Si effettua una crittazione con la terza chiave
+
+Da queste specifiche si può dedurre che ci saranno tre diverse modalit&agrave; di funzionamento in base alle chiavi scelte:
+* Tutte e tre le chiavi sono uguali: Il risultato &egrave; quello della semplice crittazione DES, perch&egrave; il secondo passaggio disfa il primo, da qui la compatibilit&agrave; con il DES originale
+* Due chiavi sono uguali: Si ha una crittazione più sicura, ovviemente le due chiavi uguali devono essere la prima e la terza, altrimenti col secondo passaggio si disferebbe il primo
+* Tre chiavi diverse: con questa modalit&grave; si ha il pi&ugrave; alto livello di sicurezza
