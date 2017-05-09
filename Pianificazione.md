@@ -45,4 +45,8 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
         * Inserimento delle tabelle degli alberi di Huffman a profondità limitata nel progetto principale
 * Realizzazione dell'interfaccia utente che permette di combinare le due funzionalit&agrave;
        
-        
+***
+
+## Grafico delle attività (Ghantt)  
+
+Dato che lo staff è abbastanza limitato (io) e che tutte le attività richiedono una fase precedente di studio non è possibile effettuare una parallelizzazione delle diverse fasi.      
