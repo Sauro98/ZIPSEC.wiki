@@ -22,4 +22,4 @@ Opera su met&agrave; blocco (32 bits) ed &egrave; costituita da 4 passaggi:
 
 ### Gestore delle chiavi
 
-Viene creata la chiave effettiva di 56 bit scartando ogni ottavo bit dalla chiave originale di 64 bit. Il 56 bit poi vengono divisi in 2 met&agrave: di 28 bit e, ad ogni ciclo dell'algoritmo, queste met&agrave; subiscono uno "bit-shifting" di uno o due bit verso sinistra a seconda del numero del ciclo e poi, tramite una funzione di permutazione, vengono presi 24 bit da ognuna delle due met&agrave; per formare la sottochiave da 48 bit. 
+Viene creata la chiave effettiva di 56 bit scartando ogni ottavo bit dalla chiave originale di 64 bit. Il 56 bit poi vengono divisi in 2 met&agrave; di 28 bit e, ad ogni ciclo dell'algoritmo, queste met&agrave; subiscono uno "bit-shifting" di uno o due bit verso sinistra a seconda del numero del ciclo e poi, tramite una funzione di permutazione, vengono presi 24 bit da ognuna delle due met&agrave; per formare la sottochiave da 48 bit. 
