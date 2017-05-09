@@ -39,3 +39,8 @@ Da queste specifiche si può dedurre che ci saranno tre diverse modalit&agrave; 
 * Tutte e tre le chiavi sono uguali: Il risultato &egrave; quello della semplice crittazione DES, perch&egrave; il secondo passaggio disfa il primo, da qui la compatibilit&agrave; con il DES originale
 * Due chiavi sono uguali: Si ha una crittazione più sicura, ovviemente le due chiavi uguali devono essere la prima e la terza, altrimenti col secondo passaggio si disferebbe il primo
 * Tre chiavi diverse: con questa modalit&grave; si ha il pi&ugrave; alto livello di sicurezza
+
+***
+
+Fonti: 
+[Wikipedia](https://it.wikipedia.org/wiki/Data_Encryption_Standard)   
