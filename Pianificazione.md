@@ -52,4 +52,4 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
 
 Dato che lo staff è abbastanza limitato (io) e che tutte le attività richiedono una fase precedente di studio non è possibile effettuare una parallelizzazione delle diverse fasi. 
 
-[grafico di Gantt](https://github.com/Sauro98/TesinaIvano/master/diagramma%20gantt/pianificazione_progetto-chart.html)     
+[grafico di Gantt](diagramma%20gantt/pianificazione_progetto-chart.html)     
