@@ -117,4 +117,4 @@ Il risultato della compressione sar&agrave;:
 
 ***
 Fonti:    
-[unversità di padova](http://www.dei.unipd.it/~capri/LDS/MATERIALE/lez0606.pdf)
+[università di padova](http://www.dei.unipd.it/~capri/LDS/MATERIALE/lez0606.pdf)
