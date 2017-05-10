@@ -54,4 +54,4 @@ Dato che lo staff è abbastanza limitato (io) e che tutte le attività richiedon
 
 
 
-[grafico di Gantt](pianificazione_progetto-chart.html)     
+![grafico di Gantt](diagramma%20gantt7pianificazione_progetto.png)     
