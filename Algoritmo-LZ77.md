@@ -17,3 +17,5 @@ Si parte con i = 0, posizionando l'inizio del look ahead buffer al primo caratte
         * se non &egrave; vero o comunque dopo aver trovato l'occorrenza, si diminuisce j finch&egrave; questo indice non si trova al di fuori del search buffer
 * Una volta trovate le eventuali occorrenze si inserisce nell'output al posto dei caratteri che formano la stringa ricercata i valori dell'origine dell'occorrenza (j) e la lunghezza di tale occorrenza (n) e si aumenta i del valore n per andare alla stringa sucessiva. Se non sono state trovate occorrenze si inserisce nell'output il carattere all'indice i e i viene incrementato di uno. 
 
+### Esempio
+` string input = "Inflate deflate";`
