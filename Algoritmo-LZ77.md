@@ -19,3 +19,26 @@ Si parte con i = 0, posizionando l'inizio del look ahead buffer al primo caratte
 
 ### Esempio
 ` string input = "Inflate deflate";`
+Dando in pasto questa stringa ad un compressore LZ77 si avr ì&agrave; il seguente risultato:
+` Step 1:
+  i = 0;
+  j = -1;
+  Il search buffer &egrave; vuoto perch&egrave; j si trova al di fuori della stringa quindi
+  output = output + input[i];
+  i++;
+`
+` Step 2:
+  i = 1;
+  j = 0;
+  input[i] = 'n'
+  finch&egrave; j > -1 e j rientra nel search buffer
+      Passo 0:
+      input[j] = 'I'
+      input[j] != input[i]
+  fine
+  non sono stati trovati riscontri perci&ograve;
+  output = output + input[i];
+  i++;
+`
+` Step 3:
+`
