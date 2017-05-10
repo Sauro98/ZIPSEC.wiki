@@ -17,6 +17,8 @@ Si parte con i = 0, posizionando l'inizio del look ahead buffer al primo caratte
         * se non &egrave; vero o comunque dopo aver trovato l'occorrenza, si diminuisce j finch&egrave; questo indice non si trova al di fuori del search buffer
 * Una volta trovate le eventuali occorrenze si inserisce nell'output al posto dei caratteri che formano la stringa ricercata i valori della distanza dell'occorrenza (i - j - 1) e la lunghezza di tale occorrenza (n) e si aumenta i del valore n per andare alla stringa sucessiva. Se non sono state trovate occorrenze si inserisce nell'output il carattere all'indice i e i viene incrementato di uno. 
 
+***
+
 ### Esempio
 ` string input = "Inflate deflate";`   
 
@@ -112,3 +114,7 @@ Il risultato sar&agrave; lo stesso fino al passaggio con i = 9
 Il risultato della compressione sar&agrave;:
 
 ` output = "Inflate def[8;5]";`  
+
+***
+Fonti:    
+[unversit&agrave; di padova] (http://www.dei.unipd.it/~capri/LDS/MATERIALE/lez0606.pdf)
