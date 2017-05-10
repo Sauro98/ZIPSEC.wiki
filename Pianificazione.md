@@ -55,7 +55,4 @@ Dato che lo staff è abbastanza limitato (io) e che tutte le attività richiedon
 
 
 [![Gantt](https://github.com/Sauro98/TesinaIvano/blob/master/diagramma%20gantt/pianificazione_progetto.png)](https://github.com/Sauro98/TesinaIvano/blob/master/diagramma%20gantt/pianificazione_progetto.png)  
-
-[[https://github.com/Sauro98/TesinaIvano/blob/master/diagramma%20gantt/pianificazione_progetto.png]]
-
-[Gantt](https://github.com/Sauro98/TesinaIvano/blob/master/diagramma%20gantt/pianificazione_progetto-chart.html)  
+ 
