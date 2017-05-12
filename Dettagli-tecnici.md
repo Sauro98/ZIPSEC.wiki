@@ -10,4 +10,9 @@ Qui sar&agrave; possibile trovare le informazioni sullo studio e l'implementazio
 
 Le varie fonti utilizzate nello studio dei diversi algoritmi sono citate all'interno della descrizione degli stessi.
 
- 
+### Strumenti utilizzati
+
+IDE: Dev-C++ su Windows 8
+TEST: tool infgen per il debug
+Diagramma di Gantt: Gantt project
+Fonti: menzionate nelle pagine di riferimento 
