@@ -5,7 +5,7 @@ Qui sar&agrave; possibile trovare le informazioni sullo studio e l'implementazio
     * [Codifica di Huffman](Codifica-di-Huffman)
     * [Algoritmo LZ77](Algoritmo-LZ77)
     * [Algoritmo DEFLATE](Algoritmo-DEFLATE)
-    * [Tabelle di hash"](Tabelle-di-hash)
+    * [Tabelle di hash](Tabelle-di-hash)
     * [Alberi di Huffman a profondità limitata](Alberi-di-Huffman-a-profondità-limitata)
 
 Le varie fonti utilizzate nello studio dei diversi algoritmi sono citate all'interno della descrizione degli stessi.
