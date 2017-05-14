@@ -12,7 +12,7 @@ Le varie fonti utilizzate nello studio dei diversi algoritmi sono citate all'int
 
 ### Strumenti utilizzati
 
-IDE: Dev-C++ su Windows 8    
+IDE: Dev-C++ su Windows 8, Visual studio 2015 su windows 8    
 TEST: tool infgen per il debug    
 Diagramma di Gantt: Gantt project    
 Fonti: menzionate nelle pagine di riferimento 
