@@ -1,0 +1,2 @@
+Le tabelle di hash sono delle strutture dati che permettono la ricerca veloce di un elemento in un vettore tramite una chiave. Ogni elemento del vettore è composto da una coppia chiave-valore.    
+Supponiamo di avere un vettore di 500 posizioni contenente stringhe e di dover ricercare 
