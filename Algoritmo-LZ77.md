@@ -1,3 +1,4 @@
+# LZ77
 L'algoritmo LZ77 permette di ridurre le dimensioni di un file sostituendo ad una "sotto-stringa" presente nella "stringa" principale un puntatore ad una occorrenza precedente della stessa "sotto-stringa" nella "stringa" principale.
 
 Lalgoritmo di compressione utilizza due buffer e 2 puntatori:
