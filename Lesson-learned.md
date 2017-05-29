@@ -1,0 +1,6 @@
+# Lesson learned #
+
+Qui sono riportati i principali problemi riscontrati e le soluzioni applicate.
+
+Problemi con la codifica c++:
+* Utilizzare le stringhe della STL c++ (`std::string`) non risulta essere sempre vantaggiosa rispetto all'utilizzo delle stringhe in stile C (`const char*`). La classe string permette di gestire stringhe di lunghezza variabile in modo semplice, mentre, usando un array di caratteri, al momento di aumentare la lunghezza della stringa occorrerebbe creare un nuovo array e copiarci dentro le informazioni del vecchio array più quelle da aggiungere manualmente. La classe string però ha notevoli svantaggi in termini di velocità. Per ottenere un singolo carattere da una stringa c++ si utilizza il metodo `std::string.at(int position)` mentre per una stringa C si usa `stringa[position]`. La differenza di velocità tra queste due funzioni è colossale. Basti pensare che la mia implementazione dell'algoritmo DES utilizzando `std::string` impiega più di otto giorni a crittografare un file di testo di 40 MB, mentre utilizzando `const char*` ci impiega poco meno di trenta secondi.
