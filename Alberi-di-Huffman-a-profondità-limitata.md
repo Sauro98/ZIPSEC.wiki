@@ -7,7 +7,8 @@ Un vettore che contiene il numero di nodi foglia presenti ad ogni profondit&agra
 Un vettore che contiene il numero di nodi non foglia presenti ad ogni profondit&agrave;: `int non_leaves_at_depth[depth]`    
 Una variabile che contiene la profondit&agrave; effettiva del'albero `int depth`.
     * Rimuovere tutti i nodi foglia a profondità maggiore di 15 e salvarli in un set S, scartando i nodi non foglia.    
-    ``` int setS = 0;
+    ``` 
+        int setS = 0;
         for (indice = 16 -> indice < depth)
             setS = setS + leaves_at_depth[indice]; // Li aggiungo al set
             leaves_at_depth[indice] = 0; //Li rimuovo
