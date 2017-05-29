@@ -6,6 +6,7 @@ Il nome ZIPSEC (secure zip) è nato dall'idea di creare un software di compressi
 La documentazione di questo progetto è stata divisa in 2 parti:
 * [Documentazione relativa alla pianificazione del progetto](Pianificazione)
 * [Dettagli tecnici](Dettagli-tecnici)
+* [Lesson learned](Lesson-learned)
 
 ZIPSEC &egrave; un programma scritto interamente da me in c++
 
