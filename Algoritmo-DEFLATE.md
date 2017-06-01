@@ -39,8 +39,24 @@ I blocchi statici si chiamano così perchè usano un albero di Huffman statico c
 ***
 ## Blocchi dinamici
 
+Per questi blocchi occorre creare un proprio albero di Huffman che il decompressore non conosce, quindi occorre includere l'albero nel pacchetto. Per risparmiare spazio nel blocco lo standard Deflate usa la seguente strategia:
+* Calcolo l'albero per i due alfabeti e mi salvo le lunghezze dei codici
+* Riscrivo la sequenza delle lunghezze dei codici per i due alberi con un alfabeto particolare che descriverò in seguito
+* Calcolo l'albero della sequenza delle lunghezze
+* Inserisco nel blocco l'albero della sequenza delle lunghezze
+* Inserisco nel blocco la sequenza delle lunghezze compresse per i due alberi con l'albero precedentemente inserito
+* Inserisco i dati compressi con gli alberi ricavati all'inizio
 
+Quando devo decodificare:
+* Leggo l'albero della sequenza delle lunghezze e lo ricreo
+* Con l'albero ottenuto leggo la sequenza delle lunghezze e ricreo i due alberi originali
+* Decodifico il contenuto
 
+L'alfabeto per memorizzare la lunghezza dei codici è il seguente:
 
+* 0 - 15: Codici di lunghezza da 0 a 15
+* 16: Ripete una lunghezza di codice precedente da 3 a 6 volte, con 2 extra bits per definire quante.
+* 17: Ripete un codice di lunghezza 0 da 3 a 10 volte con 3 extra bits.
+* 18: Ripete un codice di lunghezza 0 da 11 a 138 volte con 7 extra bits.
 
-
+Questo implica che gli alberi iniziali devono avere una profondità massima di 15 bits, da qui la necessità di usare alberi a profondità limitata
