@@ -8,6 +8,9 @@ Qui sar&agrave; possibile trovare le informazioni sullo studio e l'implementazio
     * [Algoritmo DEFLATE](Algoritmo-DEFLATE)
     * [Tabelle di hash](Tabelle-di-hash)
     * [Alberi di Huffman a profondità limitata](Alberi-di-Huffman-a-profondità-limitata)
+* Formati di file:
+    * [Formato gzip](gzip)
+    * [Formato sgzip](sgzip)
 
 Le varie fonti utilizzate nello studio dei diversi algoritmi sono citate all'interno della descrizione degli stessi.
 
