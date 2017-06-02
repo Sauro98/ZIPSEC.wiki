@@ -38,12 +38,13 @@ Il progetto è stato quindi diviso in diverse fasi per ognuna delle due parti:
         * Verifica del corretto funzionamento del formato dinamico attraverso il decompressore di test infgen
         * Implementazione dell'algoritmo di decompressione
     * Studio dei metodi di ottimizzazione dell'algoritmo DEFLATE
-        * Raccolta di informazioni relative alle tabelle di hash e delle tabelle di hash "a catena"
-        * Realizzazione di un progetto di prova che utilizza le tabelle di hash "a catena"
-        * Inserimento delle tabelle di hash "a catena" nel progetto principale
+        * Raccolta di informazioni relative alle tabelle di hash
+        * Realizzazione di un progetto di prova che utilizza le tabelle di hash
+        * Inserimento delle tabelle di hash nel progetto principale
         * Raccolta di informazioni relative alla creazione di alberi di Huffman a profondità limitata
         * Realizzazione di un progetto di prova che utilizza gli alberi di Huffman a profondità limitata
         * Inserimento delle tabelle degli alberi di Huffman a profondità limitata nel progetto principale
+        * Ulteriori ottimizzazioni delle performances
 * Realizzazione dell'interfaccia utente che permette di combinare le due funzionalit&agrave;
        
 ***
