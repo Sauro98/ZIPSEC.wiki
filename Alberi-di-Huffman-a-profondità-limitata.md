@@ -26,10 +26,10 @@ Una variabile che contiene la profondit&agrave; effettiva del'albero `int depth`
          ```  
          while(set_S > 0){
                 int c_depth = 14;
-                while(leaves_at_depth[c_depth] < 1)  // Trovo la foglia con profondit&agrave; massima minore di 14
-                    c_depth--;                       //
+                while(leaves_at_depth[c_depth] < 1)  // Trovo la foglia con profondità massima minore di 14
+                    c_depth--;                       
                 leaves_at_depth[c_depth] -= 1;       // Lo tolgo
-                leaves_at_depth[c_depth + 1] += 2;   // E aggiungo i due figli alla profondit&agrave; sucessiva
+                leaves_at_depth[c_depth + 1] += 2;   // E aggiungo i due figli alla profondità sucessiva
                 set_S--;
             }
         ```
