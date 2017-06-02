@@ -114,8 +114,7 @@ Il risultato sar&agrave; lo stesso fino al passaggio con i = 9
 
 Il risultato della compressione sar&agrave;:
 
-` output = "Inflate def[8;4
-]";`  
+` output = "Inflate def[8;4]";`  
 
 ***
 Fonti:    
