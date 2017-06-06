@@ -6,9 +6,8 @@
 
 Classe 5 AI 
 
-## <p style="text-align: center;"> Donadi Ivano</p>
+                                                        Donadi Ivano
 
-
-# ZIPSEC, applicazione c++
+                                                  ZIPSEC, applicazione c++
 
 ***
