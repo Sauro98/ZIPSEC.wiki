@@ -1,13 +1,12 @@
 ***
 
-### Isiss Antonio Scarpa, Anno scolastico 2016-2017
+### Isiss Antonio Scarpa, Anno scolastico 2016-2017 Classe 5 AI 
 
 ***
 
-Classe 5 AI 
 
-                                                        Donadi Ivano
+# Donadi Ivano
 
-                                                  ZIPSEC, applicazione c++
+# ZIPSEC, applicazione c++
 
 ***
